@@ -60,7 +60,7 @@ const anatomy = svg({
 
 // 3. Adopt: pin, add your own, a person accepts. Focal is the person.
 const steps = [
-  { x: 120, n: 1, head: 'Pin and vendor', sub: ['subject-vocabulary.json', 'names 0.9'] },
+  { x: 120, n: 1, head: 'Pin and vendor', sub: ['subject-vocabulary.json', 'names 0.10'] },
   { x: 500, n: 2, head: 'Add your own', sub: ['extend the core,', 'or replace it'] },
   { x: 880, n: 3, head: 'Suggest', sub: ['reasons for each,', 'never writes'] }
 ];

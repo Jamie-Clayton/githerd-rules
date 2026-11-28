@@ -1,11 +1,11 @@
 ---
-title: Subject Vocabulary Standard 0.9 core scheme
-description: The eight concepts of the 0.9 core scheme.
+title: Subject Vocabulary Standard 0.10 core scheme
+description: The eight concepts of the 0.10 core scheme.
 ---
 
 # The core scheme
 
-**Version 0.9, pre-release.** The concepts of [`0.9/scheme.json`](0.9/scheme.json). Every adopting repository shares them unless its register replaces the core. Write them in front-matter `subject` by their notation.
+**Version 0.10, pre-release.** The concepts of [`0.10/scheme.json`](0.10/scheme.json). Every adopting repository shares them unless its register replaces the core. Write them in front-matter `subject` by their notation.
 
 This page is generated from `scheme.json`; a test fails if the two differ.
 
@@ -106,7 +106,7 @@ Tests, continuous integration, releases, packaging, refactoring and performance 
 - **Suggester hints:** pester, playwright, e2e, bdd, reqnroll, release, nuget, refactor, tech debt, latency
 - **ISO/IEC 25010:2023, informative:** maintainability, performance efficiency, reliability
 
-`ability:authoring` is reserved as a narrower concept of Governability and is not published in 0.9.
+`ability:authoring` is reserved as a narrower concept of Governability and is not published in 0.10.
 
 ---
 

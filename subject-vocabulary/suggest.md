@@ -1,17 +1,17 @@
 ---
-title: Subject Vocabulary Standard 0.9 suggestion
-description: How a suggester proposes subjects for a document, version 0.9 (pre-release).
+title: Subject Vocabulary Standard 0.10 suggestion
+description: How a suggester proposes subjects for a document, version 0.10 (pre-release).
 ---
 
 # Subject Vocabulary Standard: suggestion
 
-**Version 0.9, pre-release.** This page specifies how a suggester proposes
+**Version 0.10, pre-release.** This page specifies how a suggester proposes
 subjects for Markdown documents, so any language can implement it and two
 suggesters given the same inputs propose the same subjects. The reference
 suggester is
-[`0.9/suggest/Suggest-Subjects.ps1`](0.9/suggest/Suggest-Subjects.ps1)
+[`0.10/suggest/Suggest-Subjects.ps1`](0.10/suggest/Suggest-Subjects.ps1)
 (PowerShell 7.4 and the `powershell-yaml` module). Its golden fixtures, in
-`0.9/suggest/fixtures/`, pin the behaviour.
+`0.10/suggest/fixtures/`, pin the behaviour.
 
 A suggester **proposes**; a person decides. It reads documents and never
 writes one, and it has no parameter that could. A person accepts suggestions
@@ -80,7 +80,7 @@ most once per concept per field, except where the table says otherwise.
 
 **Definition terms.** At vocabulary load, each concept's `definition` is
 normalised and split into words once; words of fewer than three characters
-and the words in [`0.9/suggest/stopwords.txt`](0.9/suggest/stopwords.txt) are
+and the words in [`0.10/suggest/stopwords.txt`](0.10/suggest/stopwords.txt) are
 removed, and the rest, de-duplicated, are its terms. A document matches a term
 when the term occurs as a word anywhere in its title, description, headings
 or body. The cap defaults to 1.5; a suggester MAY expose it (the reference
@@ -120,7 +120,7 @@ decimal places). `s` is the sum of the reasons' rounded weights.
 ## 5. Output
 
 A suggestions document valid against
-[`0.9/suggestions.schema.json`](0.9/suggestions.schema.json): one entry per
+[`0.10/suggestions.schema.json`](0.10/suggestions.schema.json): one entry per
 document in path order (repository-relative, `/`-separated), with its
 `existing` subject entries as written and its suggestions. The same inputs
 always give the same document; `generatedAt` is optional and ignored when
@@ -131,9 +131,9 @@ outputs are compared.
 A suggester's quality is its recall against subjects people chose: run it
 with each document's own `subject` entries hidden, and count, per concept,
 the share of documents a person tagged with that concept that the suggester
-proposes it for. The 0.9 baseline is recorded in the reference suggester's
-tests: a synthetic labelled corpus in `0.9/suggest/recall/`, written for the
-standard, with its per-concept recall in `0.9/suggest/recall/baseline.json`.
+proposes it for. The 0.10 baseline is recorded in the reference suggester's
+tests: a synthetic labelled corpus in `0.10/suggest/recall/`, written for the
+standard, with its per-concept recall in `0.10/suggest/recall/baseline.json`.
 A change to a suggester MUST NOT lower any concept's recall on that corpus by
 more than 0.05.
 

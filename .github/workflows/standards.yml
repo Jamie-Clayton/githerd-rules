@@ -118,13 +118,26 @@ jobs:
         # a reference suggester's. None yet is a pass, not a failure.
         working-directory: .
         shell: pwsh
+        #
+        # Superseded folders whose tests cannot pass on current PowerShell are
+        # listed in $superseded and skipped; the folder itself stays published
+        # unchanged, because adopters compare their vendored copy byte for byte.
+        #   subject-vocabulary/0.9/check: its guard resolves scheme.schema.json
+        #   only where Test-Json fetched external $refs unasked (PowerShell
+        #   before 7.4.21, 7.5.12 and 7.6.7). Fixed in 0.10.
         run: |
           $ErrorActionPreference = 'Stop'
+          $superseded = @('subject-vocabulary/0.9/check/')
           $tests = @(
             Get-ChildItem -Directory | Where-Object Name -NotMatch '^[._]' |
               ForEach-Object { Get-ChildItem -LiteralPath $_.FullName -Directory | Where-Object Name -Match '^[0-9]+\.[0-9]+$' } |
-              ForEach-Object { Get-ChildItem -LiteralPath $_.FullName -Recurse -File -Filter '*.Tests.ps1' }
+              ForEach-Object { Get-ChildItem -LiteralPath $_.FullName -Recurse -File -Filter '*.Tests.ps1' } |
+              Where-Object {
+                $relative = [IO.Path]::GetRelativePath($PWD, $_.FullName).Replace('\', '/')
+                -not @($superseded | Where-Object { $relative.StartsWith($_, [StringComparison]::Ordinal) }).Count
+              }
           )
+          "PowerShell $($PSVersionTable.PSVersion); skipping superseded: $($superseded -join ', ')"
           if ($tests.Count -eq 0) { 'No Pester tests in any standard version folder.'; return }
           if (-not (Get-Module Pester -ListAvailable | Where-Object Version -GE ([version]'5.5.0'))) {
             Install-Module Pester -MinimumVersion 5.5.0 -Scope CurrentUser -Force -SkipPublisherCheck
