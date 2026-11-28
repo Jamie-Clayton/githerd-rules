@@ -1,14 +1,14 @@
 ---
-title: Subject Vocabulary Standard 0.9 specification
-description: Normative definition of subject-vocabulary.json and the core scheme, version 0.9 (pre-release).
+title: Subject Vocabulary Standard 0.10 specification
+description: Normative definition of subject-vocabulary.json and the core scheme, version 0.10 (pre-release).
 ---
 
 # Subject Vocabulary Standard: specification
 
-**Version 0.9, pre-release.** This version is published for testing before 1.0.
-It may still change within its `0.9/` folder; see [Versioning](#versioning).
+**Version 0.10, pre-release.** This version is published for testing before 1.0.
+It may still change within its `0.10/` folder; see [Versioning](#versioning).
 
-The machine-readable definitions are the JSON Schemas in [`0.9/`](index.md#files-for-version-09).
+The machine-readable definitions are the JSON Schemas in [`0.10/`](index.md#files-for-version-010).
 Where this page and a schema disagree, the schema wins for the schema-level
 rules and this page wins for the [semantic rules](#semantic-rules).
 
@@ -22,8 +22,8 @@ appear in all capitals.
 
 | Layer | Owned by | Lives at |
 | --- | --- | --- |
-| The core scheme | This standard | `0.9/scheme.json` |
-| The format, resolution and suggestion | This standard | `0.9/`, [resolve.md](resolve.md), [suggest.md](suggest.md) |
+| The core scheme | This standard | `0.10/scheme.json` |
+| The format, resolution and suggestion | This standard | `0.10/`, [resolve.md](resolve.md), [suggest.md](suggest.md) |
 | A repository's adoption register | That repository | `docs/registers/subject-vocabulary.json` (RECOMMENDED path) |
 | Which subjects a document carries | Its author | front-matter `subject` |
 
@@ -56,7 +56,7 @@ concept's IRI is the register's `conceptBase`, its prefix, `/` and its name.
 
 ## The core scheme
 
-`0.9/scheme.json` holds the core abilities; see [The core scheme](scheme.md).
+`0.10/scheme.json` holds the core abilities; see [The core scheme](scheme.md).
 `ability:` always means this scheme: no repository may define, redefine or
 reuse it.
 
@@ -67,7 +67,7 @@ reuse it.
 
 | Key | Meaning |
 | --- | --- |
-| `$schema` | REQUIRED. The released version followed: `.../subject-vocabulary/0.9/subject-vocabulary.schema.json` |
+| `$schema` | REQUIRED. The released version followed: `.../subject-vocabulary/0.10/subject-vocabulary.schema.json` |
 | `title`, `identifier`, `modified` | REQUIRED Dublin Core envelope; the other Dublin Core terms of the lifecycle standard are OPTIONAL |
 | `core` | `extend` (default): the core abilities plus this register's concepts. `replace`: this register's concepts only |
 | `prefixes` | Local prefixes this register opts into resolution; default `theme` and `component`; never `ability` |
@@ -111,7 +111,7 @@ normalisation of [resolve.md](resolve.md) step 3.
 
 The reference checker is
 [`.github/conformance/subject-vocabulary-semantic.mjs`](https://github.com/Jamie-Clayton/githerd-rules/blob/main/.github/conformance/subject-vocabulary-semantic.mjs);
-the adopter guard, [`0.9/check/Test-SubjectVocabulary.ps1`](0.9/check/Test-SubjectVocabulary.ps1),
+the adopter guard, [`0.10/check/Test-SubjectVocabulary.ps1`](0.10/check/Test-SubjectVocabulary.ps1),
 implements the same rules in PowerShell and is tested against every example.
 
 ### Conformance examples

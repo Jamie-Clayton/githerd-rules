@@ -1,18 +1,18 @@
 ---
-title: Subject Vocabulary Standard 0.9 resolution
-description: How a subject token in front matter resolves to a concept, version 0.9 (pre-release).
+title: Subject Vocabulary Standard 0.10 resolution
+description: How a subject token in front matter resolves to a concept, version 0.10 (pre-release).
 ---
 
 # Subject Vocabulary Standard: resolution
 
-**Version 0.9, pre-release.** This page is normative. Every tool that reads
+**Version 0.10, pre-release.** This page is normative. Every tool that reads
 subjects (a validator, a dashboard, a suggester, an MCP server) resolves them
 with these steps, so two tools never disagree about what a subject means.
 
-The fixtures in `0.9/resolve/fixtures/` pin the
+The fixtures in `0.10/resolve/fixtures/` pin the
 behaviour: each gives a core scheme, an adoption register and subject tokens,
 and the resolutions a conforming resolver returns. The reference resolver,
-[`0.9/resolve/Resolve-Subject.ps1`](0.9/resolve/Resolve-Subject.ps1) (PowerShell
+[`0.10/resolve/Resolve-Subject.ps1`](0.10/resolve/Resolve-Subject.ps1) (PowerShell
 7.4, no modules), passes them all. A resolver in another language conforms when
 it passes them too.
 
