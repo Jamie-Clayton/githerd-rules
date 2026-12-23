@@ -1,7 +1,7 @@
 ---
 id: ghfm-rule-index
 title: "GHFM compliance rule index"
-description: "Catalogue of the 14 GHFM front-matter diagnostic rules emitted by the Githerd harness metadata validator."
+description: "Catalogue of the 15 GHFM front-matter diagnostic rules emitted by the Githerd harness metadata validator."
 creator: scripts/Build-RuleDocs.ps1
 subject:
   - compliance-rule
@@ -41,6 +41,7 @@ blocks it.
 | [GHFM0015](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0015) | `unknown-subject-concept` | `warning` | B |
 | [GHFM0016](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0016) | `subject-outside-policy` | `warning` | B |
 | [GHFM0017](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0017) | `subject-count-outside-policy` | `warning` | B |
+| [GHFM0018](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0018) | `initiative-briefing-incomplete` | `error` | A |
 
 ## Rules by ability
 
@@ -49,11 +50,11 @@ Each rule page names the abilities of the
 
 | Ability | Rules |
 | ------- | ----- |
-| `ability:governability` | [GHFM0001](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0001), [GHFM0002](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0002), [GHFM0003](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0003), [GHFM0004](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0004), [GHFM0005](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0005), [GHFM0006](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0006), [GHFM0007](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0007), [GHFM0009](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0009), [GHFM0010](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0010), [GHFM0014](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0014), [GHFM0016](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0016) |
+| `ability:governability` | [GHFM0001](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0001), [GHFM0002](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0002), [GHFM0003](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0003), [GHFM0004](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0004), [GHFM0005](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0005), [GHFM0006](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0006), [GHFM0007](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0007), [GHFM0009](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0009), [GHFM0010](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0010), [GHFM0014](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0014), [GHFM0016](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0016), [GHFM0018](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0018) |
 | `ability:interoperability` | [GHFM0003](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0003), [GHFM0006](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0006) |
 | `ability:securability` | [GHFM0005](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0005) |
 | `ability:discoverability` | [GHFM0007](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0007), [GHFM0015](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0015), [GHFM0016](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0016), [GHFM0017](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0017) |
-| `ability:traceability` | [GHFM0008](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0008), [GHFM0014](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0014) |
+| `ability:traceability` | [GHFM0008](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0008), [GHFM0014](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0014), [GHFM0018](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0018) |
 | `ability:observability` | [GHFM0010](https://jamie-clayton.github.io/githerd-rules/rules/GHFM0010) |
 
 ## Using a rule identifier
